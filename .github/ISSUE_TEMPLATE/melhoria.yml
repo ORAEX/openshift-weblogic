@@ -1,0 +1,18 @@
+name: Melhoria
+description: Mudança com resultado observável para quem usa.
+title: "[melhoria] "
+body:
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Resultado e aceite
+      description: O que muda para quem usa e como comprovar em homologação.
+    validations:
+      required: true
+  - type: textarea
+    id: impacto
+    attributes:
+      label: Permissões, custo e dados
+      description: Permissão nova, custo de infraestrutura ou de IA e dados de cliente envolvidos.
+    validations:
+      required: true

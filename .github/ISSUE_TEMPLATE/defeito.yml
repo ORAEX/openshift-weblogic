@@ -1,0 +1,17 @@
+name: Defeito
+description: Diferença entre esperado e observado, sem dado de cliente nem segredo.
+title: "[defeito] "
+body:
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Esperado e observado
+    validations:
+      required: true
+  - type: textarea
+    id: reproducao
+    attributes:
+      label: Reprodução e evidência
+      description: Ambiente (homologação ou produção), commit ou digest, entrada sintética e resultado. Não inclua e-mail real, token ou print com dado de cliente.
+    validations:
+      required: true

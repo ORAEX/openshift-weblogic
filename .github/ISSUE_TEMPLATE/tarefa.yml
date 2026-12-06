@@ -1,0 +1,23 @@
+name: Tarefa
+description: Executar um item de plano com aceite observável.
+title: "[tarefa] "
+body:
+  - type: input
+    id: origem
+    attributes:
+      label: Origem
+      description: ID do item no plano, issue ou PR de origem, quando houver.
+  - type: textarea
+    id: aceite
+    attributes:
+      label: Resultado e teste de aceite
+      description: O que muda e como comprovar.
+    validations:
+      required: true
+  - type: textarea
+    id: dependencias
+    attributes:
+      label: Dependências e autorizações
+      description: Liste itens anteriores, infraestrutura, consentimentos e custo envolvidos.
+    validations:
+      required: true
