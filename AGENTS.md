@@ -11,6 +11,6 @@ Outro produto do cluster é confidencial: não traga código, dado, arquitetura,
 | Tarefa | Onde consultar |
 |---|---|
 | Antes de criar pasta, workflow ou PR | [Pastas e fluxo](https://github.com/ORAEX/oraex-workflows/blob/main/docs/PASTAS.md) |
-| Antes de abrir, revisar ou integrar um PR | [Esteira da ORAEX](https://github.com/ORAEX/oraex-workflows/blob/main/docs/ESTEIRA.md) |
+| Antes de abrir, revisar ou integrar um PR, ou de promover para produção | [Esteira da ORAEX](https://github.com/ORAEX/oraex-workflows/blob/main/docs/ESTEIRA.md) |
 | Escrever commit, título de PR ou nome de branch | [Padrão de commits](https://github.com/ORAEX/oraex-workflows/blob/main/COMMITS.md) |
 | Antes de escrever para o time (PR, issue, comentário, mensagem de interface) | [Vocabulário](https://github.com/ORAEX/oraex-workflows/blob/main/docs/VOCABULARIO.md) |
